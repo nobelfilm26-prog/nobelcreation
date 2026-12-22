@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nobelfilm26-prog.github.io/nobelcreation/sitemap.xml
