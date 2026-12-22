@@ -1,0 +1,20 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Hind Siliguri",system-ui,sans-serif;background:#12081c;color:#f4eef8;line-height:1.65}
+a{color:#ffb3c1}header{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:12px 20px;background:rgba(18,8,28,.94);border-bottom:1px solid #4a235a}
+header img{width:48px;height:48px;border-radius:12px}.brand b{font-size:20px;letter-spacing:.5px}.brand b span{color:#e63950}.brand small{display:block;color:#cdb8dd}
+nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:14px}nav a{color:#f4eef8;text-decoration:none;font-weight:600}nav a:hover{color:#ffb3c1}
+#lang{background:#7b1230;color:#fff;border:1px solid #e63950;border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:700}
+.hero{text-align:center;padding:64px 20px 48px;background:radial-gradient(circle at 50% 0,#5b1a78 0,#2a0f3d 45%,#12081c 100%)}
+.hero img{width:132px;height:132px;border-radius:28px;box-shadow:0 12px 40px rgba(230,57,80,.35)}
+.hero h1{font-size:clamp(36px,7vw,64px);margin:16px 0 4px}.hero h1 span{color:#e63950}
+.umbrella{font-size:clamp(17px,3vw,22px);color:#ffd9e0;font-weight:700}
+.tag{color:#dccbea;max-width:720px;margin:10px auto}
+.cta{display:inline-block;margin:8px;background:#c1123f;color:#fff!important;padding:13px 28px;border-radius:999px;text-decoration:none;font-weight:700}
+.cta.alt{background:#3d1663;border:1px solid #8b5cf6}
+main{max-width:980px;margin:auto;padding:28px 20px 48px}h2{font-size:30px;border-left:5px solid #e63950;padding-left:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card,.links a{background:#1e0f30;border:1px solid #4a235a;border-radius:16px;padding:20px;text-decoration:none;color:#f4eef8}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.links b{display:block;font-size:18px}.links span{color:#cdb8dd}
+.placeholder{border:2px dashed #8b5cf6;border-radius:16px;padding:28px;text-align:center;background:#1a0b2a}
+footer{background:#0b0514;border-top:1px solid #4a235a;padding:32px 20px;text-align:center;color:#cdb8dd}
+footer a{margin:0 8px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;color:#000;padding:8px;z-index:99}
+@media(max-width:640px){nav{margin-left:0}header{justify-content:center;text-align:center}.hero{padding:40px 16px}}
